@@ -1,0 +1,207 @@
+{
+  "facts": [
+    {
+      "type": "event",
+      "subject": "Netherfield Park",
+      "subject_kind": "place",
+      "attribute": "event",
+      "value": "has been let to a new tenant",
+      "quote": "“My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?”"
+    },
+    {
+      "type": "relationship",
+      "subject": "Bingley",
+      "subject_kind": "character",
+      "attribute": "tenant of",
+      "value": "Netherfield Park",
+      "quote": "Why, my dear, you must know, Mrs. Long says that Netherfield is taken by a young man of large fortune from the north of England;"
+    },
+    {
+      "type": "attribute",
+      "subject": "Bingley",
+      "subject_kind": "character",
+      "attribute": "wealth",
+      "value": "large fortune, four or five thousand a year",
+      "quote": "Oh, single, my dear, to be sure! A single man of large fortune; four or five thousand a year."
+    },
+    {
+      "type": "attribute",
+      "subject": "Bingley",
+      "subject_kind": "character",
+      "attribute": "origin",
+      "value": "from the north of England",
+      "quote": "Why, my dear, you must know, Mrs. Long says that Netherfield is taken by a young man of large fortune from the north of England;"
+    },
+    {
+      "type": "attribute",
+      "subject": "Bingley",
+      "subject_kind": "character",
+      "attribute": "marital status",
+      "value": "single",
+      "quote": "Oh, single, my dear, to be sure! A single man of large fortune; four or five thousand a year."
+    },
+    {
+      "type": "event",
+      "subject": "Bingley",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "came to see Netherfield and agreed to take it",
+      "quote": "that he came down on Monday in a chaise and four to see the place, and was so much delighted with it that he agreed with Mr. Morris immediately;"
+    },
+    {
+      "type": "event",
+      "subject": "Bingley",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "to take possession of Netherfield before Michaelmas",
+      "quote": "that he is to take possession before Michaelmas, and some of his servants are to be in the house by the end of next week."
+    },
+    {
+      "type": "event",
+      "subject": "Mr. Morris",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "agreed with Bingley regarding Netherfield",
+      "quote": "that he came down on Monday in a chaise and four to see the place, and was so much delighted with it that he agreed with Mr. Morris immediately;"
+    },
+    {
+      "type": "event",
+      "subject": "Mrs. Long",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "visited Mrs. Bennet and told her about Netherfield",
+      "quote": "“But it is,” returned she; “for Mrs. Long has just been here, and she told me all about it.”"
+    },
+    {
+      "type": "attribute",
+      "subject": "Mr. Bennet",
+      "subject_kind": "character",
+      "attribute": "personality",
+      "value": "quick parts, sarcastic humour, reserve, and caprice",
+      "quote": "Mr. Bennet was so odd a mixture of quick parts, sarcastic humour, reserve, and caprice, that the experience of three-and-twenty years had been insufficient to make his wife understand his character."
+    },
+    {
+      "type": "attribute",
+      "subject": "Mrs. Bennet",
+      "subject_kind": "character",
+      "attribute": "personality",
+      "value": "mean understanding, little information, and uncertain temper",
+      "quote": "She was a woman of mean understanding, little information, and uncertain temper."
+    },
+    {
+      "type": "attribute",
+      "subject": "Mrs. Bennet",
+      "subject_kind": "character",
+      "attribute": "life's business",
+      "value": "getting her daughters married",
+      "quote": "The business of her life was to get her daughters married: its solace was visiting and news."
+    },
+    {
+      "type": "relationship",
+      "subject": "Mr. Bennet",
+      "subject_kind": "character",
+      "attribute": "husband of",
+      "value": "Mrs. Bennet",
+      "quote": "“My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?”"
+    },
+    {
+      "type": "relationship",
+      "subject": "Mrs. Bennet",
+      "subject_kind": "character",
+      "attribute": "wife of",
+      "value": "Mr. Bennet",
+      "quote": "“My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?”"
+    },
+    {
+      "type": "attribute",
+      "subject": "Mrs. Bennet",
+      "subject_kind": "character",
+      "attribute": "number of children",
+      "value": "five grown-up daughters",
+      "quote": "When a woman has five grown-up daughters, she ought to give over thinking of her own beauty."
+    },
+    {
+      "type": "event",
+      "subject": "Sir William Lucas",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "determined to visit Bingley",
+      "quote": "Sir William and Lady Lucas are determined to go, merely on that account; for in general, you know, they visit no new comers."
+    },
+    {
+      "type": "event",
+      "subject": "Lady Lucas",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "determined to visit Bingley",
+      "quote": "Sir William and Lady Lucas are determined to go, merely on that account; for in general, you know, they visit no new comers."
+    },
+    {
+      "type": "relationship",
+      "subject": "Sir William Lucas",
+      "subject_kind": "character",
+      "attribute": "husband of",
+      "value": "Lady Lucas",
+      "quote": "Sir William and Lady Lucas are determined to go, merely on that account; for in general, you know, they visit no new comers."
+    },
+    {
+      "type": "attribute",
+      "subject": "Lizzy",
+      "subject_kind": "character",
+      "attribute": "personality",
+      "value": "has more quickness than her sisters",
+      "quote": "but Lizzy has something more of quickness than her sisters."
+    },
+    {
+      "type": "relationship",
+      "subject": "Lizzy",
+      "subject_kind": "character",
+      "attribute": "daughter of",
+      "value": "Mr. Bennet",
+      "quote": "though I must throw in a good word for my little Lizzy."
+    },
+    {
+      "type": "relationship",
+      "subject": "Lizzy",
+      "subject_kind": "character",
+      "attribute": "daughter of",
+      "value": "Mrs. Bennet",
+      "quote": "I desire you will do no such thing. Lizzy is not a bit better than the others: and I am sure she is not half so handsome as Jane, nor half so good-humoured as Lydia."
+    },
+    {
+      "type": "attribute",
+      "subject": "Jane",
+      "subject_kind": "character",
+      "attribute": "appearance",
+      "value": "handsome",
+      "quote": "I am sure she is not half so handsome as Jane, nor half so good-humoured as Lydia."
+    },
+    {
+      "type": "attribute",
+      "subject": "Lydia",
+      "subject_kind": "character",
+      "attribute": "personality",
+      "value": "good-humoured",
+      "quote": "I am sure she is not half so handsome as Jane, nor half so good-humoured as Lydia."
+    },
+    {
+      "type": "relationship",
+      "subject": "Jane",
+      "subject_kind": "character",
+      "attribute": "daughter of",
+      "value": "Mrs. Bennet",
+      "quote": "I am sure she is not half so handsome as Jane, nor half so good-humoured as Lydia."
+    },
+    {
+      "type": "relationship",
+      "subject": "Lydia",
+      "subject_kind": "character",
+      "attribute": "daughter of",
+      "value": "Mrs. Bennet",
+      "quote": "I am sure she is not half so handsome as Jane, nor half so good-humoured as Lydia."
+    }
+  ],
+  "model": "claude-sonnet-5",
+  "inputTokens": 3663,
+  "outputTokens": 5662
+}

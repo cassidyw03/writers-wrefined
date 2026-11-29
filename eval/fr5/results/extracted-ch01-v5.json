@@ -1,0 +1,215 @@
+{
+  "facts": [
+    {
+      "type": "event",
+      "subject": "Mrs. Long",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "tells Mrs. Bennet that Netherfield Park has been let",
+      "quote": "for Mrs. Long has just been here, and she\ntold me all about it."
+    },
+    {
+      "type": "attribute",
+      "subject": "Netherfield Park",
+      "subject_kind": "place",
+      "attribute": "status",
+      "value": "newly let to a young man of large fortune",
+      "quote": "Netherfield Park is let at last?"
+    },
+    {
+      "type": "relationship",
+      "subject": "Bingley",
+      "subject_kind": "character",
+      "attribute": "tenant of",
+      "value": "Netherfield Park",
+      "quote": "Netherfield is taken\nby a young man of large fortune from the north of England"
+    },
+    {
+      "type": "attribute",
+      "subject": "Bingley",
+      "subject_kind": "character",
+      "attribute": "fortune",
+      "value": "large; four or five thousand a year",
+      "quote": "Oh, single, my dear, to be sure! A single man of large fortune; four or\nfive thousand a year."
+    },
+    {
+      "type": "attribute",
+      "subject": "Bingley",
+      "subject_kind": "character",
+      "attribute": "status",
+      "value": "single",
+      "quote": "Oh, single, my dear, to be sure! A single man of large fortune; four or\nfive thousand a year."
+    },
+    {
+      "type": "attribute",
+      "subject": "Bingley",
+      "subject_kind": "character",
+      "attribute": "also known as",
+      "value": "from the north of England",
+      "quote": "Netherfield is taken\nby a young man of large fortune from the north of England"
+    },
+    {
+      "type": "event",
+      "subject": "Bingley",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "came to see Netherfield Park and agreed to take it immediately",
+      "quote": "he came\ndown on Monday in a chaise and four to see the place, and was so much\ndelighted with it that he agreed with Mr. Morris immediately"
+    },
+    {
+      "type": "event",
+      "subject": "Bingley",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "plans to take possession of Netherfield before Michaelmas",
+      "quote": "he is\nto take possession before Michaelmas, and some of his servants are to be\nin the house by the end of next week."
+    },
+    {
+      "type": "relationship",
+      "subject": "Mr. Morris",
+      "subject_kind": "character",
+      "attribute": "owner of",
+      "value": "Netherfield Park",
+      "quote": "he agreed with Mr. Morris immediately"
+    },
+    {
+      "type": "relationship",
+      "subject": "Mr. Bennet",
+      "subject_kind": "character",
+      "attribute": "husband of",
+      "value": "Mrs. Bennet",
+      "quote": "the experience of three-and-twenty years had\nbeen insufficient to make his wife understand his character."
+    },
+    {
+      "type": "attribute",
+      "subject": "Mr. Bennet",
+      "subject_kind": "character",
+      "attribute": "personality",
+      "value": "a mixture of quick parts, sarcastic humour, reserve, and caprice",
+      "quote": "Mr. Bennet was so odd a mixture of quick parts, sarcastic humour,\nreserve, and caprice, that the experience of three-and-twenty years had\nbeen insufficient to make his wife understand his character."
+    },
+    {
+      "type": "relationship",
+      "subject": "Mr. Bennet",
+      "subject_kind": "character",
+      "attribute": "prefers",
+      "value": "Elizabeth Bennet",
+      "quote": "But you are always giving _her_ the preference."
+    },
+    {
+      "type": "relationship",
+      "subject": "Mrs. Bennet",
+      "subject_kind": "character",
+      "attribute": "wife of",
+      "value": "Mr. Bennet",
+      "quote": "the experience of three-and-twenty years had\nbeen insufficient to make his wife understand his character."
+    },
+    {
+      "type": "attribute",
+      "subject": "Mrs. Bennet",
+      "subject_kind": "character",
+      "attribute": "personality",
+      "value": "a woman of mean understanding, little information, and uncertain temper",
+      "quote": "She was a woman of mean understanding, little information, and uncertain\ntemper."
+    },
+    {
+      "type": "event",
+      "subject": "Mrs. Bennet",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "hopes Mr. Bingley will fall in love with and marry one of her daughters",
+      "quote": "But it is very likely that he\n_may_ fall in love with one of them, and therefore you must visit him as\nsoon as he comes.”"
+    },
+    {
+      "type": "attribute",
+      "subject": "Jane",
+      "subject_kind": "character",
+      "attribute": "appearance",
+      "value": "handsome",
+      "quote": "she is not half so handsome as Jane, nor half so\ngood-humoured as Lydia."
+    },
+    {
+      "type": "relationship",
+      "subject": "Jane",
+      "subject_kind": "character",
+      "attribute": "daughter of",
+      "value": "Mr. Bennet",
+      "quote": "When a woman has five\ngrown-up daughters, she ought to give over thinking of her own beauty."
+    },
+    {
+      "type": "attribute",
+      "subject": "Lydia",
+      "subject_kind": "character",
+      "attribute": "personality",
+      "value": "good-humoured",
+      "quote": "she is not half so handsome as Jane, nor half so\ngood-humoured as Lydia."
+    },
+    {
+      "type": "relationship",
+      "subject": "Lydia",
+      "subject_kind": "character",
+      "attribute": "daughter of",
+      "value": "Mr. Bennet",
+      "quote": "When a woman has five\ngrown-up daughters, she ought to give over thinking of her own beauty."
+    },
+    {
+      "type": "attribute",
+      "subject": "Elizabeth Bennet",
+      "subject_kind": "character",
+      "attribute": "personality",
+      "value": "has more quickness than her sisters",
+      "quote": "but Lizzy has something more of\nquickness than her sisters.”"
+    },
+    {
+      "type": "relationship",
+      "subject": "Elizabeth Bennet",
+      "subject_kind": "character",
+      "attribute": "daughter of",
+      "value": "Mr. Bennet",
+      "quote": "When a woman has five\ngrown-up daughters, she ought to give over thinking of her own beauty."
+    },
+    {
+      "type": "event",
+      "subject": "Sir William Lucas",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "determined to visit Mr. Bingley upon his arrival",
+      "quote": "Sir William and Lady Lucas are determined to go,\nmerely on that account; for in general, you know, they visit no new\ncomers."
+    },
+    {
+      "type": "event",
+      "subject": "Lady Lucas",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "determined to visit Mr. Bingley upon his arrival",
+      "quote": "Sir William and Lady Lucas are determined to go,\nmerely on that account; for in general, you know, they visit no new\ncomers."
+    },
+    {
+      "type": "event",
+      "subject": "Mr. Bennet",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "jokingly offers his consent for Bingley to marry whichever daughter he chooses",
+      "quote": "I will send a few lines by you to assure him of my\nhearty consent to his marrying whichever he chooses of the girls--though\nI must throw in a good word for my little Lizzy."
+    },
+    {
+      "type": "event",
+      "subject": "Mr. Bennet",
+      "subject_kind": "character",
+      "attribute": "event",
+      "value": "sarcastically promises to visit twenty young men of fortune if they come to the neighbourhood",
+      "quote": "Depend upon it, my dear, that when there are twenty, I will visit them\nall."
+    },
+    {
+      "type": "attribute",
+      "subject": "Mr. Bennet",
+      "subject_kind": "character",
+      "attribute": "status",
+      "value": "refuses to visit Mr. Bingley unless his wife insists",
+      "quote": "I see no occasion for that. You and the girls may go--or you may send\nthem by themselves, which perhaps will be still better; for as you are\nas handsome as any of them, Mr. Bingley might like you the best of the\nparty.”"
+    }
+  ],
+  "model": "claude-sonnet-5",
+  "inputTokens": 3812,
+  "outputTokens": 4855
+}
